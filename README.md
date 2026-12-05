@@ -28,6 +28,7 @@ notebooks/
   savant_scrape_updated.ipynb    collects and checks the season and game-level data
   weather_scrape.ipynb           collects game conditions (weather, start times, umpires)
   game_simulator.ipynb           builds the simulator, tunes it on 2022-2025 and backtests 2026
+  visualizations_generator.ipynb builds the visualizations used in the final report of the project
 data/raw/                        41 CSV files of season statistics, one row per player
 data/games/                      48 CSV files of game-level data, keyed by game
 data/simulation/                 simulator settings, 2026 predictions, evaluation tables and figures
