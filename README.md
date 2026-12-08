@@ -17,6 +17,7 @@ Data collection is done. Two notebooks download the data, check it and save it a
 - **Game-level data** for every regular-season game from 2022 through 2026: schedules, final scores, starting lineups and pitchers, and bullpens. For 2022 through 2025 it also includes every plate appearance, runner movement and Statcast pitch. Those four seasons are for building the model. 2026 has no play-by-play data, so it can be held out for testing.
 - **Game conditions** for every game from 2022 through 2026: temperature, sky or roof condition, wind, start times, attendance and umpires, from `notebooks/weather_scrape.ipynb`.
 
+
 The files from the saved run are included, so you don't need to download anything to start working with the data.
 
 A first version of the simulator is built in `notebooks/game_simulator.ipynb`, following the implementation plan ([Word](project_deliverables/MLB_Game_Simulator_Implementation_Plan.docx), [PDF](project_deliverables/MLB_Game_Simulator_Implementation_Plan.pdf)). It simulates each game one plate appearance at a time about 1,000 times and turns the share of simulated wins into each team's win probability. It's developed on 2022-2025 and tested as a retrospective backtest on the completed 2026 season, against actual results. The earlier [evaluation plan](project_deliverables/evaluation_plan_mini_deliverable_team_23.docx) proposed comparing with sportsbook odds; that comparison isn't part of this run. See [Running the simulator](#running-the-simulator).
@@ -61,6 +62,9 @@ The raw API responses behind these tables are cached outside the repository, in 
 - [Baseball Savant](https://baseballsavant.mlb.com): season statistics, expected statistics, percentile rankings and Statcast pitches
 - [FanGraphs](https://www.fangraphs.com): season batting and pitching leaderboards
 - [MLB Stats API](https://statsapi.mlb.com): handedness, schedules, game feeds, box scores, rosters, transactions and game conditions
+
+Data used in this work were retrieved through publicly accessible APIs from Baseball Savant, FanGraphs, and the MLB Stats API. 
+No separate data license was obtained for these materials. Please consult each provider’s current terms and policies regarding attribution, permitted use, and redistribution.
 
 ## Getting started
 
