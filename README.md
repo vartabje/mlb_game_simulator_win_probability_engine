@@ -1,6 +1,6 @@
 # MLB Game Simulator and Win Probability Engine
 
-This is Team 23's capstone project for the University of Michigan Master of Applied Data Science program. The goal is to estimate how likely each team is to win an MLB game by simulating the game many times from player statistics.
+This is Team 23's capstone project for the University of Michigan Master of Applied Data Science program. The goal is to estimate how likely each team is to win an MLB game by simulating the game many times from player statistics. (Note: We did not create this project with the goal of using our model to help with decisions in gambling. Our team does not endorse the use of our project in predicting baseball game outcomes for the use of making decisions with gambling.)
 
 ## Team
 
